@@ -166,23 +166,6 @@
 ---
 
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=thanhzkx&theme=radical&hide_border=true&show_icons=true" />
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thanhzkx&theme=radical&hide_border=true&layout=compact" />
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=thanhzkx&theme=radical&hide_border=true" />
-</p>
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=thanhzkx&theme=react-dark&hide_border=true&area=true" />
-</p>
-
 ---
 
 ## 🎯 Current Focus
