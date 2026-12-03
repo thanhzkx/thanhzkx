@@ -104,28 +104,40 @@
 
 ## 📂 Featured Projects
 
+### 🧠 Edge AI & IoT
+
 <p align="center">
-  <a href="https://github.com/thanhzkx/rfid-access-control-system">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=rfid-access-control-system&theme=radical&show_owner=true" />
+  <a href="https://github.com/thanhzkx/water-quality-monitoring-system">
+    <img width="49%" src="assets/cards/water-quality-monitoring-system.svg" />
   </a>
-  <a href="https://github.com/thanhzkx/raspberry-pi-equation-solver">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=raspberry-pi-equation-solver&theme=tokyonight&show_owner=true" />
+  <a href="https://github.com/thanhzkx/iot-environmental-monitoring-system">
+    <img width="49%" src="assets/cards/iot-environmental-monitoring-system.svg" />
   </a>
 </p>
 
+### 🔧 Embedded Systems & Wireless Networks
+
+<p align="center">
+  <a href="https://github.com/thanhzkx/esp32-ble-mesh-sensor-network">
+    <img width="49%" src="assets/cards/esp32-ble-mesh-sensor-network.svg" />
+  </a>
+  <a href="https://github.com/thanhzkx/zigbee-gateway-prototype">
+    <img width="49%" src="assets/cards/zigbee-gateway-prototype.svg" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/thanhzkx/rfid-access-control-system">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=rfid-access-control-system&theme=dracula&show_owner=true" />
+    <img width="49%" src="assets/cards/rfid-access-control-system.svg" />
   </a>
   <a href="https://github.com/thanhzkx/raspberry-pi-equation-solver">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=raspberry-pi-equation-solver&theme=merko&show_owner=true" />
+    <img width="49%" src="assets/cards/raspberry-pi-equation-solver.svg" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/thanhzkx/aquarium-monitoring-system">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=aquarium-monitoring-system&theme=nightowl&show_owner=true" />
+    <img width="49%" src="assets/cards/aquarium-monitoring-system.svg" />
   </a>
 </p>
 
@@ -133,10 +145,10 @@
 
 <p align="center">
   <a href="https://github.com/thanhzkx/thermocouple-temperature-measurement">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=thermocouple-temperature-measurement&theme=onedark&show_owner=true" />
+    <img width="49%" src="assets/cards/thermocouple-temperature-measurement.svg" />
   </a>
   <a href="https://github.com/thanhzkx/frequency-response-circuit-simulation">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=frequency-response-circuit-simulation&theme=highcontrast&show_owner=true" />
+    <img width="49%" src="assets/cards/frequency-response-circuit-simulation.svg" />
   </a>
 </p>
 
@@ -144,14 +156,15 @@
 
 <p align="center">
   <a href="https://github.com/thanhzkx/rf-power-amplifier-design">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=rf-power-amplifier-design&theme=synthwave&show_owner=true" />
+    <img width="49%" src="assets/cards/rf-power-amplifier-design.svg" />
   </a>
   <a href="https://github.com/thanhzkx/mimo-wifi-simulation">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=mimo-wifi-simulation&theme=algolia&show_owner=true" />
+    <img width="49%" src="assets/cards/mimo-wifi-simulation.svg" />
   </a>
 </p>
 
 ---
+
 
 ## 📊 GitHub Statistics
 
