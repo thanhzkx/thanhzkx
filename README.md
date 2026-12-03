@@ -141,6 +141,18 @@
   </a>
 </p>
 
+### 🔌 Digital Logic & Hardware Products
+
+<p align="center">
+  <a href="https://github.com/thanhzkx/logic-bit-educational-kit">
+    <img width="49%" src="assets/cards/logic-bit-educational-kit.svg" />
+  </a>
+  <a href="https://github.com/thanhzkx/full-adder-educational-kit">
+    <img width="49%" src="assets/cards/full-adder-educational-kit.svg" />
+  </a>
+</p>
+
+
 ### ⚡ Electronics & Hardware Design
 
 <p align="center">
