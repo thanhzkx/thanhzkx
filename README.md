@@ -101,29 +101,18 @@
 
 ---
 
+
 ## 📂 Featured Projects
 
-### 🧠 Edge AI & IoT
-
 <p align="center">
-  <a href="https://github.com/thanhzkx/water-quality-monitoring-system">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=water-quality-monitoring-system&theme=radical&show_owner=true" />
+  <a href="https://github.com/thanhzkx/rfid-access-control-system">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=rfid-access-control-system&theme=radical&show_owner=true" />
   </a>
-  <a href="https://github.com/thanhzkx/iot-environmental-monitoring-system">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=iot-environmental-monitoring-system&theme=tokyonight&show_owner=true" />
+  <a href="https://github.com/thanhzkx/raspberry-pi-equation-solver">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=raspberry-pi-equation-solver&theme=tokyonight&show_owner=true" />
   </a>
 </p>
 
-### 🔧 Embedded Systems & Wireless Networks
-
-<p align="center">
-  <a href="https://github.com/thanhzkx/esp32-ble-mesh-sensor-network">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=esp32-ble-mesh-sensor-network&theme=gruvbox&show_owner=true" />
-  </a>
-  <a href="https://github.com/thanhzkx/zigbee-gateway-prototype">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=thanhzkx&repo=zigbee-gateway-prototype&theme=dark&show_owner=true" />
-  </a>
-</p>
 
 <p align="center">
   <a href="https://github.com/thanhzkx/rfid-access-control-system">
